@@ -1,7 +1,7 @@
 # 🚀 STEP Project Vite React
 ## Create project
 ```
-npm create vite@latest my-app
+ npm create vite@latest my-app -- --template react
 ```
 
 Install dependency
