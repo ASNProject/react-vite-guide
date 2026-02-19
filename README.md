@@ -7,6 +7,8 @@
 Install dependency
 ```
 cd my-app
+npm install react-router-dom
+npm install axios
 npm install
 ```
 
