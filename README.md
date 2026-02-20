@@ -21,6 +21,11 @@ npm run dev
 ```
 npm install tailwindcss @tailwindcss/vite
 ```
+or 
+```
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+```
 
 ## Configure Vite
 - Open vite.config.js
@@ -36,6 +41,29 @@ export default defineConfig({
     tailwindcss(),
   ],
 })
+```
+
+if use postcss
+- Edit `tailwind.config.js`
+```
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: [
+    "./index.html",
+    "./src/**/*.{js,ts,jsx,tsx}",
+  ],
+  theme: {
+    extend: {},
+  },
+  plugins: [],
+}
+```
+
+edit `scr/index.css`
+```
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 ```
 
 ## Add Tailwind to CSS
